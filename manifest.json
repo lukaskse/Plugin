@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "URL Parser",
+  "version": "1.0.0",
+  "description": "Parsing pages with usage",
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "URL Parser"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage", 
+    "activeTab",
+    "cookies",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.bazos.cz/*",
+    "http://*.bazos.cz/*"
+  ]
+}
